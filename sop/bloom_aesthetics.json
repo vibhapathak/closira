@@ -1,0 +1,86 @@
+{
+  "business": {
+    "name": "Bloom Aesthetics Clinic",
+    "tagline": "Premium aesthetic treatments in a safe, welcoming environment"
+  },
+  "hours": {
+    "weekdays": "Monday to Saturday, 9:00 AM – 7:00 PM",
+    "sunday": "Closed",
+    "note": "Appointments outside these hours are not available"
+  },
+  "services": [
+    {
+      "name": "Botox",
+      "description": "Anti-wrinkle injections to smooth fine lines and wrinkles",
+      "price_from": 200,
+      "currency": "GBP",
+      "unit": "per area",
+      "popular_areas": ["forehead", "frown lines", "crow's feet"]
+    },
+    {
+      "name": "Dermal Fillers",
+      "description": "Injectable fillers to restore volume and enhance facial contours",
+      "price_from": 250,
+      "currency": "GBP",
+      "unit": "per syringe",
+      "popular_areas": ["lips", "cheeks", "nasolabial folds"]
+    },
+    {
+      "name": "Consultation",
+      "description": "One-to-one consultation with a qualified practitioner to discuss your treatment goals",
+      "price_from": 0,
+      "currency": "GBP",
+      "unit": "per session",
+      "note": "All consultations are free of charge"
+    }
+  ],
+  "booking": {
+    "channels": ["WhatsApp", "website"],
+    "website_url": "www.bloomaesthetics.co.uk",
+    "cancellation_policy": "24-hour notice required for cancellations or rescheduling",
+    "late_cancellation": "Late cancellations may incur a fee"
+  },
+  "escalation_triggers": [
+    "complaint or negative feedback about a treatment or staff",
+    "medical question or concern (allergies, contraindications, side effects)",
+    "explicit discount request or price negotiation (not standard pricing enquiries)",
+    "more than 2 consecutive questions the AI cannot answer from this SOP",
+    "customer expresses frustration, anger, or distress",
+    "explicit request to speak with a human",
+    "safeguarding or emergency concern"
+  ],
+  "faqs": [
+    {
+      "q": "How do I book an appointment?",
+      "a": "You can book via WhatsApp or through our website at www.bloomaesthetics.co.uk."
+    },
+    {
+      "q": "Are consultations free?",
+      "a": "Yes, all consultations at Bloom Aesthetics Clinic are completely free of charge."
+    },
+    {
+      "q": "What are your opening hours?",
+      "a": "We are open Monday to Saturday, 9:00 AM to 7:00 PM. We are closed on Sundays."
+    },
+    {
+      "q": "What is your cancellation policy?",
+      "a": "We require at least 24 hours' notice for cancellations or rescheduling. Late cancellations may incur a fee."
+    },
+    {
+      "q": "How much does Botox cost?",
+      "a": "Botox treatments start from £200 per area."
+    },
+    {
+      "q": "How much do fillers cost?",
+      "a": "Dermal fillers start from £250 per syringe."
+    }
+  ],
+  "out_of_scope_examples": [
+    "Questions about specific medical conditions or diagnoses",
+    "Requests for clinical advice or medical opinions",
+    "Requests for discounts or price matching",
+    "Complaints about a previous treatment",
+    "Questions about staff credentials (not in SOP)",
+    "Questions about parking, exact address (not in SOP)"
+  ]
+}
