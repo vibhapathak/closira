@@ -38,7 +38,7 @@ closira/
 
 ```bash
 git clone  https://github.com/vibhapathak/closira
-cd closira-workflow
+cd closira
 ```
 
 ### 2. Create a virtual environment
